@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="名前を入力して、今日のうさぎタイプとレア度を診断しよう。">
+  <title>うさぎタイプ診断</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="うさぎタイプ診断 ホーム">うさぎ日和 <span>RABBIT DIARY</span></a>
+    <div class="header-note">きょうのあなたとうさぎの相性は？</div>
+  </header>
+
+  <main id="top" class="page-shell">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="eyebrow">YOUR LITTLE RABBIT</p>
+        <h1 id="page-title">うさぎタイプ診断</h1>
+        <p class="intro">名前を入れると、あなたにぴったりなうさぎが見つかるよ。<br>何度でも診断して、いろんな子に出会ってみよう。</p>
+      </div>
+      <div class="hero-bunny" aria-hidden="true">🐇</div>
+    </section>
+
+    <section class="diagnosis-panel" aria-labelledby="form-title">
+      <div class="section-label"><span>01</span> LET'S FIND YOUR BUNNY</div>
+      <h2 id="form-title">あなたのお名前は？</h2>
+      <p class="hint">ニックネームでも大丈夫。結果はこのページだけで楽しめるよ。</p>
+      <label for="user-name" class="visually-hidden">診断する名前</label>
+      <div class="input-row">
+        <input id="user-name" name="user-name" type="text" maxlength="20" placeholder="例：うさぎ好きさん" autocomplete="off">
+        <button id="diagnosis-button" type="button">診断する <span aria-hidden="true">→</span></button>
+      </div>
+      <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+    </section>
+
+    <section id="result-area" class="result-area" aria-live="polite" aria-atomic="true"></section>
+
+    <section class="collection-panel" aria-labelledby="collection-title">
+      <div class="collection-heading">
+        <div>
+          <div class="section-label"><span>02</span> YOUR BUNNY BOOK</div>
+          <h2 id="collection-title">出会ったうさぎ</h2>
+        </div>
+        <p class="collection-count"><strong id="discovery-count">0</strong><span> / 8 種</span></p>
+      </div>
+      <p class="hint">診断するたびに、新しいうさぎに出会えるかも。</p>
+      <div id="collection-list" class="collection-list">
+        <p class="empty-collection">最初の診断をして、うさぎ図鑑をはじめよう。</p>
+      </div>
+    </section>
+
+    <p class="fine-print">※ レア度は診断を楽しむための目安です。名前と診断回数を使って結果を決めています。</p>
+  </main>
+
+  <footer class="site-footer">MADE WITH A LITTLE HOP <span aria-hidden="true">♡</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
